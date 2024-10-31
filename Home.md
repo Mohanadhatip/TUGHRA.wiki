@@ -1,4 +1,4 @@
-
+# Welcome to the TUGHRA Wiki!
 ## Overview
 TUGHRA is an open-source encryption library designed to provide robust End-to-End Encryption (E2EE) capabilities, ensuring that your data remains private and secure during transmission. By leveraging advanced algorithms and customizable encryption cycles, TUGHRA enables developers to seamlessly integrate secure communication into their applications.
 
